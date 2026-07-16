@@ -1,11 +1,9 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.6.11822.322 stable
+VisualStudioVersion = 18.6.11822.322
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NepalJobPortal", "NepalJobPortal\NepalJobPortal.csproj", "{AF842CE7-8E53-48D5-AF81-8621511FC290}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NepalJobPortalAPI", "NepalJobPortalAPI\NepalJobPortalAPI.csproj", "{4E9BFFC5-9909-4281-86D3-2F916D81EC0F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Elevate Workforce", "NepalJobPortal\Elevate Workforce.csproj", "{AF842CE7-8E53-48D5-AF81-8621511FC290}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -17,10 +15,6 @@ Global
 		{AF842CE7-8E53-48D5-AF81-8621511FC290}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{AF842CE7-8E53-48D5-AF81-8621511FC290}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{AF842CE7-8E53-48D5-AF81-8621511FC290}.Release|Any CPU.Build.0 = Release|Any CPU
-		{4E9BFFC5-9909-4281-86D3-2F916D81EC0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{4E9BFFC5-9909-4281-86D3-2F916D81EC0F}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{4E9BFFC5-9909-4281-86D3-2F916D81EC0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{4E9BFFC5-9909-4281-86D3-2F916D81EC0F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
